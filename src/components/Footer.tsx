@@ -125,9 +125,19 @@ export function Footer() {
             </div>
           </div>
 
-          <div className="mt-8 flex flex-col items-start justify-between gap-4 text-xs text-slate-400 lg:flex-row lg:items-center">
-            <p className="leading-relaxed">{siteConfig.companyRegistration}</p>
-            <div className="flex flex-wrap shrink-0 items-center gap-x-6 gap-y-2">
+          <div className="mt-8 flex flex-col items-center justify-between gap-5 text-center text-xs text-slate-400 lg:flex-row lg:items-center lg:text-left">
+            <div className="space-y-1">
+              <p className="text-slate-300">
+                &copy; {new Date().getFullYear()} {siteConfig.companyName} &bull; Registered
+                in England &amp; Wales No.{" "}
+                <span className="tabular-nums">{siteConfig.companyNumber}</span>
+              </p>
+              <p className="text-[11px] text-slate-500">
+                Registered Office: {siteConfig.registeredOffice}
+              </p>
+            </div>
+
+            <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 lg:justify-end">
               <button
                 type="button"
                 onClick={() => setActiveDoc("privacy")}
