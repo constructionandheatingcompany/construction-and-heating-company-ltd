@@ -4,6 +4,7 @@
 
 [build.environment]
   NODE_VERSION = "22"
+  NETLIFY_PREVIEW_FEEDBACK = "false"
 
 [[headers]]
   for = "/*"
