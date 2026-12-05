@@ -125,9 +125,9 @@ export function Footer() {
             </div>
           </div>
 
-          <div className="mt-8 flex flex-col items-start justify-between gap-4 text-xs text-slate-400 sm:flex-row sm:items-center">
+          <div className="mt-8 flex flex-col items-start justify-between gap-4 text-xs text-slate-400 lg:flex-row lg:items-center">
             <p className="leading-relaxed">{siteConfig.companyRegistration}</p>
-            <div className="flex shrink-0 items-center gap-6">
+            <div className="flex flex-wrap shrink-0 items-center gap-x-6 gap-y-2">
               <button
                 type="button"
                 onClick={() => setActiveDoc("privacy")}
@@ -142,6 +142,17 @@ export function Footer() {
               >
                 Terms of Business
               </button>
+              <span className="text-[11px] uppercase tracking-wider text-slate-400">
+                Created by{" "}
+                <a
+                  href="https://infinitosoftwares.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold text-[#E05A2B] underline underline-offset-4 transition-colors hover:text-[#F07246]"
+                >
+                  Infinito Softwares Pvt. Ltd.
+                </a>
+              </span>
             </div>
           </div>
         </div>
